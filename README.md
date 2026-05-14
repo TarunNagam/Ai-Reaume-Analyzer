@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Ai-Reaume-Analyzer
+Built an AI Resume Analyzer using React, HTML, CSS, and JavaScript to evaluate resumes with ATS-style scoring, keyword matching, and skill extraction. It also compares resume content with job descriptions and gives clear improvement suggestions through a clean, responsive interface.
+>>>>>>> 6cb9628177bb5b1a0086beda925a047fb83e5757
